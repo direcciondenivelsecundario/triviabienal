@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seleccionados de la Encuesta</title>
+  <!-- Tailwind CSS CDN para estilos rápidos y responsive -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<<body class="text-slate-100 min-h-screen py-10 px-4 font-sans bg-cover bg-center bg-no-repeat bg-fixed"
+      style="background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://lh3.googleusercontent.com/d/1oQKcMyWMsrjChFz7AOtcP6Ve3SesP4MH');">
+    
+    <!-- Encabezado principal -->
+    <header class="text-center mb-10">
+      <h1 class="text-3xl md:text-5xl font-bold text-amber-400 mb-3">Participantes de la Trivia</h1>
+      <p class="text-slate-400 text-lg">Top 10 de mejores participantes</p>
+    </header>
+
+    <!-- Estado de carga -->
+    <div id="loader" class="text-center py-12">
+      <p class="text-slate-400 animate-pulse text-lg">Cargando datos desde la planilla...</p>
+    </div>
+
+    <!-- Grilla donde se dibujan las 10 personas -->
+    <div id="grid-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 hidden">
+      <!-- Se genera dinámicamente con JS -->
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
